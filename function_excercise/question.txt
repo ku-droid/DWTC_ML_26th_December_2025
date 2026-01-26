@@ -1,0 +1,96 @@
+Mini Banking App – Exercise
+
+Objective:
+Create a simple banking program in Python with admin and user roles.
+
+Requirements:
+
+Admin
+        Username: admin, Password: admin123
+        Can register new users (username, password, initial balance)
+        Can view all users and their balances
+        Can logout
+
+Users
+        Can login with their username and password
+        Can deposit money
+        Can withdraw money (if sufficient balance)
+        Can check balance
+        Can logout
+
+Program Flow
+        Main menu:
+        Login
+        Exit
+
+After login, show Admin Menu or User Menu depending on role.
+Menus should loop until logout.
+Data Structure:
+Use a dictionary to store accounts:
+
+accounts = {
+    "Alice": {"password": "alice123", "balance": 100.0},
+    "Bob": {"password": "bob123", "balance": 50.0}
+}
+
+functionalities:
+    both users
+
+    def login(username, password)
+    def logout()
+
+
+    admin :
+    def register()
+    def display_all()
+
+    users:
+    def withdraw()
+    def deposit()
+    def check_balance()
+    def display()
+
+
+pseudo code
+while True:
+    input("Enter your choice 1 for login 2 for logout")
+    input(username)
+    input(password)
+    login(username, password)
+
+    if username == "admin"
+        choices(display all, logout)
+
+    elif :username in accounts.keys()
+        password
+
+        choices (deposit withdraw checkbalance, logout)
+    
+    else: login failed
+    
+
+
+def login(username, password):
+    if username == "admin":
+        if password == "admin_password":
+            return "admin"
+    elif username in accounts.keys():
+        if password == accounts[username]["password"]
+            return "user"
+    else:
+        None
+
+Username: admin, Password: admin123
+
+accounts = {
+    "alice": {"password": "alice123", "balance": 100.0},
+    "bob": {"password": "bob123", "balance": 50.0}
+}
+
+login_message = login("admin", "admin_password")
+if login_message == "admin":
+    show(admin_dashboard)
+if login_message =="user":
+    show(user_dashboard)
+
+print(login_message)
